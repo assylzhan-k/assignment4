@@ -1,7 +1,5 @@
 package com.example.airlined.model;
-
 public abstract class Flight {
-
     protected String flightNumber;
     protected String from;
     protected String to;
@@ -15,7 +13,6 @@ public abstract class Flight {
         this.totalSeats = totalSeats;
         this.bookedSeats = 0;
     }
-
     public boolean bookSeat() {
         if (bookedSeats < totalSeats) {
             bookedSeats++;
@@ -27,11 +24,9 @@ public abstract class Flight {
     public int getAvailableSeats() {
         return totalSeats - bookedSeats;
     }
-
     public String getFlightNumber() {
         return flightNumber;
     }
-
     public abstract double calculatePrice();
 
     @Override

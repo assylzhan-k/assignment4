@@ -1,5 +1,4 @@
 package com.example.airlined.repository;
-
 import com.example.airlined.model.Passenger;
 import org.springframework.stereotype.Repository;
 
@@ -24,7 +23,6 @@ public class PassengerDAO {
         ps.executeUpdate();
         con.close();
     }
-
     public List<Passenger> getAllPassengers() throws SQLException {
         List<Passenger> list = new ArrayList<>();
         Connection con = DriverManager.getConnection(URL, USER, PASSWORD);
@@ -40,7 +38,6 @@ public class PassengerDAO {
         con.close();
         return list;
     }
-
     public void updatePassengerName(int id, String newName) throws SQLException {
         Connection con = DriverManager.getConnection(URL, USER, PASSWORD);
         String sql = "UPDATE passenger SET name = ? WHERE id = ?";
@@ -50,7 +47,6 @@ public class PassengerDAO {
         ps.executeUpdate();
         con.close();
     }
-
     public void deletePassenger(int id) throws SQLException {
         Connection con = DriverManager.getConnection(URL, USER, PASSWORD);
         String sql = "DELETE FROM passenger WHERE id = ?";

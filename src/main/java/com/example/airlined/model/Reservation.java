@@ -1,5 +1,4 @@
 package com.example.airlined.model;
-
 public class Reservation {
     private Passenger passenger;
     private Flight flight;
@@ -10,7 +9,6 @@ public class Reservation {
         this.passenger = passenger;
         this.flight = flight;
     }
-
     public Passenger getPassenger() {
         return passenger;
     }

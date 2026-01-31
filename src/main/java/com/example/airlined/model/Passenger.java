@@ -6,14 +6,12 @@ public class Passenger {
     private String name;
     private String passportNumber;
 
-    public Passenger() {}  // нужен для JSON
+    public Passenger() {}
 
     public Passenger(String name, String passportNumber) {
         this.name = name;
         this.passportNumber = passportNumber;
     }
-
-    // getters и setters
     public int getId() { return id; }
     public void setId(int id) { this.id = id; }
 
